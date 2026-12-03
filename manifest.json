@@ -6,6 +6,12 @@
       "file": "files/update-b1-v27.pck",
       "size": 236,
       "sha256": "50517c4c6f9a9ddf76c91fa80b89c48eaec6be3bcf257b52e485ce2851967c09"
+    },
+    "b2": {
+      "version": 28,
+      "file": "files/update-b2-v28.pck",
+      "size": 236,
+      "sha256": "6ad8082b17cf3c81624b8da27d5ca1cd897cb5bc6436b3f9fd08d8c52738c8e3"
     }
   }
 }
