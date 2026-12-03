@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "latest": {
+    "b1": {
+      "version": 27,
+      "file": "files/update-b1-v27.pck",
+      "size": 236,
+      "sha256": "50517c4c6f9a9ddf76c91fa80b89c48eaec6be3bcf257b52e485ce2851967c09"
+    }
+  }
+}
