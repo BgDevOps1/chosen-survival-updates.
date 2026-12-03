@@ -8,10 +8,10 @@
       "sha256": "50517c4c6f9a9ddf76c91fa80b89c48eaec6be3bcf257b52e485ce2851967c09"
     },
     "b2": {
-      "version": 37,
-      "file": "files/update-b2-v37.pck",
-      "size": 125860,
-      "sha256": "b0c05c7bd609af156624feeb640cdba081e0e1929a4edc87d5303a7d77b7498c"
+      "version": 42,
+      "file": "files/update-b2-v42.pck",
+      "size": 192652,
+      "sha256": "4953df0e1ef187b377b4c468f8407fc44edae1604b5ecfd94c6a3a368414a5ac"
     }
   }
 }
